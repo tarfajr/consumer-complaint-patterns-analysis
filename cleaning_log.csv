@@ -1,0 +1,9 @@
+step,column,decision,rows_affected
+1,All text columns,Trimmed leading/trailing whitespace,0
+2,Sub-product,"Blank -> 'Not provided' (optional field, all 7 under Checking or savings account)",7
+3,Sub-issue,Blank -> 'Not provided' (not every Issue has a Sub-issue),10858
+4,Company public response,Blank -> 'No public response recorded' (optional company field; NOT an inferred response),2175
+5,Timely response?,Blank -> 'In progress (not assessed)'; excluded from timely-% denominator; never treated as 'No',1494
+6,Company response to consumer,"'Closed' -> 'Closed (no detail recorded)' (8 records; kept, but excluded from relief-type tests)",8
+7,Product,Added 'product_short' label for charts; original Product kept,62516
+8,Derived fields,"Added year, month, month_name, quarter, year_quarter, year_month, forwarding_days, is_in_progress",62516

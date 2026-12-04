@@ -1,0 +1,8 @@
+Hypothesis,Test,Statistic,p-value,Effect size,Reject H0 (alpha=0.01)
+H1 volumes differ across years (2018-22),Chi-square GOF,chi2=2447,< 1e-300,w=0.23,True
+H1b monotonic monthly trend,Kendall tau,tau=0.59,6.045e-14,tau=0.59,True
+H2 intervals differ by product,Kruskal-Wallis,H=1527,< 1e-300,eps2=0.0243,True
+H3 issue associated with response category,Chi-square independence,chi2=5735,< 1e-300,V=0.267,True
+H4a response mix changed over years,Chi-square independence,chi2=294,6.878e-56,V=0.049,True
+H4b timely status changed over years,Chi-square independence,chi2=2663,< 1e-300,V=0.209,True
+H5 intervals differ across years,Kruskal-Wallis,H=1653,< 1e-300,eps2=0.0263,True
