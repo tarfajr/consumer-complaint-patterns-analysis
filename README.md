@@ -61,14 +61,5 @@ Consumer-reported data; no customer/transaction denominator; partial periods; ve
 ## 9. Contribution to the wider project
 Provides validated cleaning rules and KPI definitions to the Data Analytics, Machine Learning and Generative AI tracks, a descriptive trend baseline for forecasting, and limitations for the risk register.
 
-## 10. Individual contribution, collaboration and revisions *(complete before submission)*
-* **My contribution:** [describe]
-* **Collaboration / integration evidence:** [e.g., shared KPI definitions with other tracks, meetings, messages]
-* **Revisions after feedback:**
-
-| Date | Feedback received | Change made |
-|---|---|---|
-| [date] | [feedback] | [revision] |
-
-## 11. Source and attribution
+## 10. Source and attribution
 Dataset: Consumer Complaints on Financial Products and Services – Bank of America (2017–2023). Data provider: Consumer Financial Protection Bureau (CFPB). Supplied by AnalystLab Africa.
